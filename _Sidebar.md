@@ -4,7 +4,7 @@
   <summary><strong>1. 📋 프로젝트 소개</strong></summary>
   <ul>
     <li><a href="https://github.com/woowacourse-teams/2025-PhotoGather/wiki/%F0%9F%93%8B-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C#%EC%86%8C%EA%B0%9C">소개</a></li>
-    <li><a href="https://github.com/woowacourse-teams/2025-PhotoGather/wiki/%F0%9F%93%8B-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C#%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95">설치 및 실행 방법</a></li>
+    <li><a href="https://github.com/woowacourse-teams/2025-PhotoGather/wiki/%F0%9F%93%8B-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a></li>
     <li><a href="https://github.com/woowacourse-teams/2025-PhotoGather/wiki/%F0%9F%93%8B-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C#%ED%8C%80%EC%9B%90-%EA%B5%AC%EC%84%B1">팀원 구성</a></li>
   </ul>
 </details>
